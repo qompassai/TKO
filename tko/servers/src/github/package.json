@@ -2,7 +2,7 @@
   "name": "@modelcontextprotocol/server-github",
   "version": "2025.2.5",
   "description": "MCP server for using the GitHub API",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Anthropic, PBC (https://anthropic.com)",
   "homepage": "https://modelcontextprotocol.io",
   "bugs": "https://github.com/modelcontextprotocol/servers/issues",

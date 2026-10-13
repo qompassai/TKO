@@ -8,7 +8,7 @@ authors = [
     { name = "Mariusz 'maledorak' Korzekwa", email = "mariusz@korzekwa.dev" },
 ]
 keywords = ["time", "timezone", "mcp", "llm"]
-license = { text = "MIT" }
+license = {text = "Apache-2.0"}
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",

@@ -7,7 +7,7 @@ requires-python = ">=3.10"
 authors = [{ name = "Anthropic, PBC." }]
 maintainers = [{ name = "Jack Adamson", email = "jadamson@anthropic.com" }]
 keywords = ["http", "mcp", "llm", "automation"]
-license = { text = "MIT" }
+license = {text = "Apache-2.0"}
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",

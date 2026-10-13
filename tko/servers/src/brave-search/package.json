@@ -2,7 +2,7 @@
   "name": "@modelcontextprotocol/server-brave-search",
   "version": "0.6.2",
   "description": "MCP server for Brave Search API integration",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Anthropic, PBC (https://anthropic.com)",
   "homepage": "https://modelcontextprotocol.io",
   "bugs": "https://github.com/modelcontextprotocol/servers/issues",
